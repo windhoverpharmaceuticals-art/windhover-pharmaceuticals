@@ -47,3 +47,87 @@
 .product-footer{box-sizing:border-box;width:100%;overflow-wrap:anywhere}
 @media(max-width:760px){.product-detail{width:100%;padding:34px 18px 60px}.product-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.product-panel{padding:18px}.product-table th{width:36%}.product-table th,.product-table td{padding:9px 8px;font-size:12px}}
 @media(max-width:430px){.product-meta{grid-template-columns:1fr 1fr}.product-topline{font-size:10px}.product-detail h1{font-size:32px;letter-spacing:-.8px}}
+
+
+/* Windhover product-page consistency: shared sizing and line-icon enquiry actions */
+.product-detail .product-meta > div{
+  min-width:0;
+  min-height:92px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.product-detail .product-meta > div:first-child{
+  border-top:3px solid #f2b51b;
+}
+.product-detail figure.molecular-structure{
+  box-sizing:border-box!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:10px!important;
+  width:100%!important;
+  max-width:680px!important;
+  min-height:390px!important;
+  margin:26px auto!important;
+  padding:22px!important;
+  border:1px solid #dce8df!important;
+  border-radius:14px!important;
+  background:#fff!important;
+  text-align:center!important;
+}
+.product-detail figure.molecular-structure img{
+  display:block!important;
+  box-sizing:border-box!important;
+  width:560px!important;
+  max-width:100%!important;
+  height:300px!important;
+  max-height:300px!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  margin:0 auto!important;
+  background:#fff!important;
+}
+.product-detail figure.molecular-structure figcaption{
+  max-width:560px!important;
+  margin:0 auto!important;
+  text-align:center!important;
+  line-height:1.5!important;
+  font-size:13px!important;
+  color:#52645a!important;
+}
+.product-detail .product-actions{
+  display:flex!important;
+  align-items:stretch!important;
+  flex-wrap:wrap!important;
+  gap:12px!important;
+  margin:24px 0 30px!important;
+}
+.product-detail .product-actions .button{
+  display:inline-flex!important;
+  flex:1 1 245px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:10px!important;
+  min-height:50px!important;
+  padding:12px 20px!important;
+  line-height:1.25!important;
+  text-decoration:none!important;
+}
+.product-detail .product-actions .button-icon{
+  display:inline-block!important;
+  flex:0 0 20px!important;
+  width:20px!important;
+  height:20px!important;
+  min-width:20px!important;
+  vertical-align:middle!important;
+}
+.product-detail .product-actions .button-green{background:#064b2c!important;color:#fff!important}
+.product-detail .product-actions .button-gold{background:#f2b51b!important;color:#17251d!important}
+@media(max-width:640px){
+  .product-detail figure.molecular-structure{min-height:350px!important;padding:14px!important}
+  .product-detail figure.molecular-structure img{width:100%!important;height:280px!important;max-height:280px!important}
+  .product-detail .product-actions{flex-direction:column!important}
+  .product-detail .product-actions .button{width:100%!important;flex:1 1 auto!important}
+}
