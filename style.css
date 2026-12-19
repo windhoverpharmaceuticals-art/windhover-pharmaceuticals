@@ -373,3 +373,6 @@ button, input, textarea { font: inherit; }
  .nav-cta{margin-top:8px;text-align:center}
 }
 
+
+/* Paired API catalogue enquiry actions */
+.api-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.api-actions .api-enquire{flex:1 1 135px;justify-content:center;text-align:center;line-height:1.35}.api-actions .api-techdata{background:#f2b51b;color:#173a26}.api-actions .api-techdata:hover{background:#df9f08}@media(max-width:520px){.api-actions{flex-direction:column;width:100%}.api-actions .api-enquire{width:100%;box-sizing:border-box}}
