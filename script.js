@@ -76,3 +76,31 @@ document.querySelectorAll(".nav-dropdown").forEach((dropdown) => {
     link.addEventListener("click", () => dropdown.removeAttribute("open"));
   });
 });
+
+
+// Multilingual selector: English, French, German, Italian, Portuguese, Russian and Spanish.
+(function addWindhoverLanguageSelector() {
+  const header = document.querySelector(".site-header");
+  if (!header || document.getElementById("google_translate_element")) return;
+
+  const selector = document.createElement("div");
+  selector.className = "language-selector";
+  selector.setAttribute("aria-label", "Website language selector");
+  selector.innerHTML = '<span class="language-globe" aria-hidden="true">🌐</span><span class="language-label">Language</span><div id="google_translate_element"></div>';
+  header.appendChild(selector);
+
+  window.googleTranslateElementInit = function () {
+    if (!window.google || !google.translate || !google.translate.TranslateElement) return;
+    new google.translate.TranslateElement({
+      pageLanguage: "en",
+      includedLanguages: "en,fr,de,it,pt,ru,es",
+      autoDisplay: false,
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, "google_translate_element");
+  };
+
+  const translateScript = document.createElement("script");
+  translateScript.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+  translateScript.async = true;
+  document.head.appendChild(translateScript);
+})();
