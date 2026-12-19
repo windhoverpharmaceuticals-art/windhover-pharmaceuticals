@@ -78,24 +78,76 @@ document.querySelectorAll(".nav-dropdown").forEach((dropdown) => {
 });
 
 
-// Multilingual selector: English, French, German, Italian, Portuguese, Russian and Spanish.
+// Accessible language menu with country flags, connected to Google Translate.
 (function addWindhoverLanguageSelector() {
   const header = document.querySelector(".site-header");
-  if (!header || document.getElementById("google_translate_element")) return;
+  if (!header || document.getElementById("windhover-language-menu")) return;
+
+  const languages = [
+    { code: "en", name: "English", flag: "gb" },
+    { code: "fr", name: "French", flag: "fr" },
+    { code: "de", name: "German", flag: "de" },
+    { code: "it", name: "Italian", flag: "it" },
+    { code: "pt", name: "Portuguese", flag: "pt" },
+    { code: "ru", name: "Russian", flag: "ru" },
+    { code: "es", name: "Spanish", flag: "es" }
+  ];
 
   const selector = document.createElement("div");
   selector.className = "language-selector";
-  selector.setAttribute("aria-label", "Website language selector");
-  selector.innerHTML = '<span class="language-globe" aria-hidden="true">🌐</span><span class="language-label">Language</span><div id="google_translate_element"></div>';
+  selector.innerHTML = `
+    <button class="language-trigger" type="button" aria-expanded="false" aria-controls="windhover-language-menu" aria-label="Choose website language">
+      <span class="language-globe" aria-hidden="true">🌍</span>
+    </button>
+    <div class="language-menu" id="windhover-language-menu" hidden>
+      ${languages.map(language => `
+        <button class="language-option" type="button" data-language="${language.code}">
+          <img src="https://flagcdn.com/w40/${language.flag}.png" alt="" width="32" height="22" loading="lazy">
+          <span>${language.name}</span>
+        </button>
+      `).join("")}
+    </div>
+    <div id="google_translate_element" aria-hidden="true"></div>
+  `;
   header.appendChild(selector);
+
+  const trigger = selector.querySelector(".language-trigger");
+  const menu = selector.querySelector(".language-menu");
+  const closeMenu = () => {
+    menu.hidden = true;
+    trigger.setAttribute("aria-expanded", "false");
+  };
+
+  trigger.addEventListener("click", () => {
+    const opening = menu.hidden;
+    menu.hidden = !opening;
+    trigger.setAttribute("aria-expanded", String(opening));
+  });
+
+  document.addEventListener("click", event => {
+    if (!selector.contains(event.target)) closeMenu();
+  });
+
+  selector.querySelectorAll(".language-option").forEach(option => {
+    option.addEventListener("click", () => {
+      const combo = document.querySelector(".goog-te-combo");
+      if (combo) {
+        combo.value = option.dataset.language;
+        combo.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+      selector.querySelectorAll(".language-option").forEach(item => {
+        item.classList.toggle("is-selected", item === option);
+      });
+      closeMenu();
+    });
+  });
 
   window.googleTranslateElementInit = function () {
     if (!window.google || !google.translate || !google.translate.TranslateElement) return;
     new google.translate.TranslateElement({
       pageLanguage: "en",
       includedLanguages: "en,fr,de,it,pt,ru,es",
-      autoDisplay: false,
-      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      autoDisplay: false
     }, "google_translate_element");
   };
 
