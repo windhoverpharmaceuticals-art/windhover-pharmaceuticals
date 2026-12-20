@@ -413,3 +413,10 @@ button, input, textarea { font: inherit; }
 .hero-premium .hero-foot{z-index:2;border-top:1px solid rgba(255,255,255,.24);padding-top:16px;bottom:26px}
 @media(max-width:900px){.hero-premium{min-height:620px}.hero-side-note{right:6vw;top:auto;bottom:105px;transform:none}.hero-premium .hero-content{max-width:650px}}
 @media(max-width:760px){.hero-premium{min-height:650px;padding:78px 7vw 115px}.hero-premium .hero-background{object-position:58% center}.hero-premium .hero-shade{background:linear-gradient(90deg,rgba(2,38,23,.94),rgba(3,58,34,.72)),linear-gradient(0deg,rgba(2,38,23,.3),transparent)}.hero-premium .hero-content h1{font-size:clamp(43px,11vw,62px)}.hero-premium .hero-copy{font-size:14px}.hero-side-note{display:none}.hero-premium .hero-foot{font-size:7px;letter-spacing:1px}}
+
+/* Windhover header logo enlargement */
+.site-header{min-height:126px}
+.brand{flex:0 0 auto}
+.brand img{width:285px;height:104px;max-width:none;object-fit:contain;object-position:left center}
+@media(max-width:1180px){.site-header{min-height:112px}.brand img{width:245px;height:92px}}
+@media(max-width:760px){.site-header{min-height:88px}.brand img{width:205px;height:76px}}
