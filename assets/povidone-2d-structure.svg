@@ -1,25 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
-<title id="title">Povidone (polyvinylpyrrolidone) repeating unit</title>
-<desc id="desc">Schematic two-dimensional repeating unit of polyvinylpyrrolidone: a carbon-carbon polymer backbone with an N-substituted 2-pyrrolidone ring. The brackets and n indicate polymer repetition.</desc>
+<title id="title">Povidone PVP 2D repeating unit</title>
+<desc id="desc">Schematic chemical repeating unit of polyvinylpyrrolidone, showing the vinyl polymer backbone attached to the nitrogen of a five-membered 2-pyrrolidone lactam ring. Brackets and n indicate repetition.</desc>
 <rect width="1000" height="520" fill="#ffffff"/>
 <g fill="none" stroke="#064b2c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M165 155 V340 M165 155 H190 M165 340 H190"/>
-  <path d="M190 248 H285 L385 248 H485"/>
-  <path d="M760 155 V340 M735 155 H760 M735 340 H760"/>
-  <path d="M385 248 L455 170"/>
-  <path d="M455 170 L555 170 L625 245 L555 320 L455 320 Z"/>
-  <path d="M555 170 L590 95"/>
-  <path d="M570 177 L605 102"/>
+  <!-- polymer repeat bracket and backbone -->
+  <path d="M145 145 V350 M145 145 H175 M145 350 H175"/>
+  <path d="M175 250 H285 L365 250 H430"/>
+  <path d="M650 250 H725 V145 M725 145 H695 M725 350 H695"/>
+  <!-- attachment from backbone carbon to ring nitrogen -->
+  <path d="M365 250 L420 165"/>
+  <!-- five-membered N-substituted lactam ring -->
+  <path d="M420 165 L520 165 L575 245 L520 325 L430 325 L385 245 Z"/>
+  <!-- carbonyl double bond -->
+  <path d="M520 165 L555 85 M535 172 L570 92"/>
 </g>
 <g fill="#064b2c" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="600">
-  <text x="215" y="235">CH₂</text>
-  <text x="320" y="235">CH</text>
-  <text x="430" y="158">N</text>
-  <text x="612" y="95">O</text>
-  <text x="795" y="270">n</text>
+  <text x="195" y="238">CH₂</text>
+  <text x="300" y="238">CH</text>
+  <text x="395" y="153">N</text>
+  <text x="580" y="88">O</text>
+  <text x="760" y="265">n</text>
 </g>
 <g fill="#53665b" font-family="Arial, Helvetica, sans-serif" font-size="24">
-  <text x="500" y="405" text-anchor="middle">POVIDONE (POLYVINYLPYRROLIDONE, PVP)</text>
-  <text x="500" y="444" text-anchor="middle">2D polymer repeating-unit representation</text>
+  <text x="500" y="410" text-anchor="middle">POVIDONE (POLYVINYLPYRROLIDONE, PVP)</text>
+  <text x="500" y="448" text-anchor="middle">2D polymer repeating-unit representation</text>
 </g>
 </svg>
