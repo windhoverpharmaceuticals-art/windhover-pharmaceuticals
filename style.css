@@ -420,3 +420,9 @@ button, input, textarea { font: inherit; }
 .brand img{width:285px;height:104px;max-width:none;object-fit:contain;object-position:left center}
 @media(max-width:1180px){.site-header{min-height:112px}.brand img{width:245px;height:92px}}
 @media(max-width:760px){.site-header{min-height:88px}.brand img{width:205px;height:76px}}
+
+/* Make the Windhover brand mark clearly visible in the header */
+.site-header{min-height:148px}
+.brand img{width:360px;height:128px}
+@media(max-width:1180px){.site-header{min-height:128px}.brand img{width:310px;height:110px}}
+@media(max-width:760px){.site-header{min-height:96px}.brand img{width:230px;height:82px}}
