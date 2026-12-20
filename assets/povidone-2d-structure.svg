@@ -6,15 +6,15 @@
   <path d="M185 205 H285 M350 205 H445 M515 205 H650"/>
   <path d="M140 150 V260 M140 150 H160 M140 260 H160"/>
   <path d="M700 150 V260 M680 150 H700 M680 260 H700"/>
-  <path d="M350 205 L425 145"/>
-  <path d="M455 145 L545 145 L590 225 L520 300 L425 260 L405 185"/>
+  <path d="M350 205 L445 145"/>
+  <path d="M445 145 L545 145 L590 225 L520 300 L425 260 L405 185 L445 145"/>
   <path d="M545 145 L585 75 M558 151 L598 81"/>
 </g>
 <g fill="#064b2c" font-family="Arial, Helvetica, sans-serif" font-weight="600">
   <text x="220" y="194" font-size="30">CH₂</text>
   <text x="315" y="194" font-size="30">CH</text>
   <text x="460" y="194" font-size="30">CH₂</text>
-  <text x="426" y="137" font-size="32">N</text>
+  <text x="412" y="137" font-size="32">N</text>
   <text x="604" y="76" font-size="32">O</text>
   <text x="720" y="218" font-size="30">n</text>
 </g>
