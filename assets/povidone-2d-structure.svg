@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+<title id="title">Povidone polymer repeating unit</title>
+<desc id="desc">Schematic two-dimensional repeating unit of polyvinylpyrrolidone, with a pyrrolidone ring attached to the polymer backbone and n indicating repetition.</desc>
+<rect width="900" height="360" fill="#ffffff"/>
+<g fill="none" stroke="#123d2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M230 180 L330 180 L390 120 L470 120 L530 180 L530 260 L450 300 L370 260 L330 180"/>
+<path d="M470 120 L510 55"/>
+<path d="M522 61 L560 18"/>
+<path d="M535 70 L573 27"/>
+<path d="M230 180 L150 180"/>
+<path d="M650 180 L735 180"/>
+</g>
+<g fill="#123d2b" font-family="Arial, sans-serif" font-size="34" font-weight="600">
+<text x="400" y="105">N</text>
+<text x="570" y="35">O</text>
+<text x="100" y="193">[</text>
+<text x="760" y="193">]</text>
+<text x="790" y="205" font-size="28">n</text>
+<text x="330" y="220" font-size="25">CH</text>
+<text x="650" y="220" font-size="25">CH₂</text>
+</g>
+<g fill="#49685a" font-family="Arial, sans-serif" font-size="22">
+<text x="450" y="340" text-anchor="middle">Polyvinylpyrrolidone (PVP) — schematic repeating unit</text>
+</g>
+</svg>
