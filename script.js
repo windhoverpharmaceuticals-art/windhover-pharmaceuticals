@@ -156,22 +156,3 @@ document.querySelectorAll(".nav-dropdown").forEach((dropdown) => {
   translateScript.async = true;
   document.head.appendChild(translateScript);
 })();
-
-/* Homepage hero banner rotation */
-(function(){
- const hero=document.querySelector(".hero-carousel");
- if(!hero)return;
- const slides=Array.from(hero.querySelectorAll(".hero-slide"));
- const dots=Array.from(hero.querySelectorAll(".hero-dots button"));
- const prev=hero.querySelector(".hero-prev"), next=hero.querySelector(".hero-next");
- let active=0, timer=null;
- function show(i){active=(i+slides.length)%slides.length;slides.forEach((s,n)=>s.classList.toggle("is-active",n===active));dots.forEach((d,n)=>d.classList.toggle("is-active",n===active));}
- function start(){if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;stop();timer=window.setInterval(()=>show(active+1),6500);}
- function stop(){if(timer)window.clearInterval(timer);timer=null;}
- prev?.addEventListener("click",()=>{show(active-1);start();});
- next?.addEventListener("click",()=>{show(active+1);start();});
- dots.forEach((d,i)=>d.addEventListener("click",()=>{show(i);start();}));
- hero.addEventListener("mouseenter",stop);hero.addEventListener("mouseleave",start);
- hero.addEventListener("focusin",stop);hero.addEventListener("focusout",start);
- show(0);start();
-})();
