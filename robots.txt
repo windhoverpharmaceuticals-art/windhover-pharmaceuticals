@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://windhoverpharmaceuticals-art.github.io/windhover-pharmaceuticals/sitemap.xml
